@@ -1,0 +1,20 @@
+{
+  "name": "jsoncomment",
+  "package": "jsoncomment",
+  "version": "1.0.0",
+  "title": "مكتبة jsoncomment — مكتبة jsoncomment للغة APL للغة APL",
+  "description": "مكتبة jsoncomment للغة APL. كلمات عربية للغة APL تلف حزمة jsoncomment.",
+  "entry": "jsoncomment_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsoncomment"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsoncomment"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsoncomment"
+}
