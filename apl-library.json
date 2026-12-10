@@ -3,7 +3,7 @@
  "package": "jsoncomment",
  "version": "1.0.0",
  "title": "مكتبة jsoncomment للغة APL",
- "description": "مكتبة jsoncomment للغة APL. كلمات عربية للغة APL تلف حزمة jsoncomment.",
+ "description": "قراءة JSON مع التعليقات والفواصل الزائدة بأسماء عربية: التحميل وتغليف المحلّلات.",
  "entry": "jsoncomment_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
